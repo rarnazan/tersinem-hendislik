@@ -64,7 +64,26 @@ corr = float(np.corrcoef(er, eo)[0, 1]) if er.std() > 0 and eo.std() > 0 else No
 corr_best, corr_lag = lag_corr(eo, er)
 
 shots_p = os.path.join(ROOT, "analysis/shots.json")
-ref_cuts = [s["start_frame"] for s in json.load(open(shots_p)).get("shots", [])[1:]] if os.path.exists(shots_p) else detect_cuts(cut_scores(rf[:n]))[0]
+
+
+def load_shots():
+    """shots.json'daki 'corrections' (yanlış pozitif kesim birleştirmeleri) uygulanmış sahne listesi."""
+    d = json.load(open(shots_p))
+    shots = [dict(x) for x in d.get("shots", [])]
+    for c in d.get("corrections", []):
+        if c.get("type") == "false_positive_cut" and len(c.get("merge", [])) == 2:
+            a, b = c["merge"]
+            ia = next((i for i, x in enumerate(shots) if x["id"] == a), None)
+            ib = next((i for i, x in enumerate(shots) if x["id"] == b), None)
+            if ia is not None and ib is not None:
+                shots[ia]["end_frame"] = shots[ib]["end_frame"]
+                shots[ia]["end_s"] = shots[ib]["end_s"]
+                shots[ia]["corrected_merge"] = b
+                del shots[ib]
+    return shots
+
+
+ref_cuts = [s["start_frame"] for s in load_shots()[1:]] if os.path.exists(shots_p) else detect_cuts(cut_scores(rf[:n]))[0]
 out_cuts = detect_cuts(cut_scores(of[:n]))[0]
 matched = [c for c in ref_cuts if any(abs(c - o) <= a.cut_tolerance for o in out_cuts)]
 offsets = [min((o - c for o in out_cuts), key=abs) for c in ref_cuts if out_cuts]
@@ -83,7 +102,7 @@ pr, po = palette(a.reference), palette(a.output)
 d = np.sqrt(((pr[:, None] - po[None]) ** 2).sum(-1))
 pal_dist = float((d.min(1).mean() + d.min(0).mean()) / 2)
 
-shots = json.load(open(shots_p)).get("shots", []) if os.path.exists(shots_p) else []
+shots = load_shots() if os.path.exists(shots_p) else []
 per_shot = [{"id": s["id"], "ssim_gray": round(float(per_frame[s["start_frame"]:min(s["end_frame"] + 1, n)].mean()), 4)}
             for s in shots if s["start_frame"] < n]
 
