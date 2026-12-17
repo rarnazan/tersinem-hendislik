@@ -1,0 +1,25 @@
+{
+  "agent": "TIMING",
+  "version": 0,
+  "status": "empty",
+  "source_video": null,
+  "summary": {},
+  "scope": [
+    "FPS",
+    "Toplam kare sayısı",
+    "Sahne süreleri",
+    "Eylem süreleri",
+    "Duraklama süreleri",
+    "Geçiş süreleri",
+    "Hareket başlangıç zamanları",
+    "Hareket bitiş zamanları",
+    "Eşzamanlı olaylar",
+    "Zamanlama bağımlılıkları",
+    "Ritim",
+    "Hızlanma ve yavaşlama"
+  ],
+  "observations": [],
+  "inferences": [],
+  "unknowns": [],
+  "components": []
+}

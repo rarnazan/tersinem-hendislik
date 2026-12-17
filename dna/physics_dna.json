@@ -1,0 +1,28 @@
+{
+  "agent": "PHYSICS",
+  "version": 0,
+  "status": "empty",
+  "source_video": null,
+  "summary": {},
+  "scope": [
+    "Yerçekimi",
+    "Kütle",
+    "Kuvvet",
+    "Momentum",
+    "Sürtünme",
+    "Çarpışma",
+    "Temas noktaları",
+    "Katı cisim davranışı",
+    "Esnek cisim davranışı (squash & stretch)",
+    "Sıvı davranışı",
+    "Parçacık davranışı",
+    "Kırılma",
+    "Deformasyon",
+    "Duman ve ateş",
+    "Fiziksel neden-sonuç zinciri"
+  ],
+  "observations": [],
+  "inferences": [],
+  "unknowns": [],
+  "components": []
+}

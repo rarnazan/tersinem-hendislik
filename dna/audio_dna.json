@@ -1,0 +1,21 @@
+{
+  "agent": "AUDIO",
+  "version": 0,
+  "status": "empty",
+  "source_video": null,
+  "summary": {},
+  "scope": [
+    "Anlatıcı ritmi",
+    "Konuşma hızı",
+    "Sessizlikler",
+    "Ses efektleri",
+    "Ortam sesleri",
+    "Müzik yapısı",
+    "Ses-görüntü senkronizasyonu",
+    "Olay-ses bağıntıları"
+  ],
+  "observations": [],
+  "inferences": [],
+  "unknowns": [],
+  "components": []
+}

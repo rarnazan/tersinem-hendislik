@@ -1,0 +1,24 @@
+{
+  "agent": "LIGHTING",
+  "version": 0,
+  "status": "empty",
+  "source_video": null,
+  "summary": {},
+  "scope": [
+    "Işık kaynakları",
+    "Işık yönleri",
+    "Işık yoğunluğu",
+    "Renk sıcaklığı",
+    "Gölge yönü",
+    "Gölge sertliği",
+    "Ortam ışığı",
+    "Yansımalar",
+    "Ambient occlusion",
+    "Pozlama",
+    "Kontrast"
+  ],
+  "observations": [],
+  "inferences": [],
+  "unknowns": [],
+  "components": []
+}

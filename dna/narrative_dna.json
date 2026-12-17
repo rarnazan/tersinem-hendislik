@@ -1,0 +1,25 @@
+{
+  "agent": "NARRATIVE",
+  "version": 0,
+  "status": "empty",
+  "source_video": null,
+  "summary": {},
+  "scope": [
+    "Açılış mekanizması",
+    "Merak boşluğu",
+    "Beklenti oluşturma",
+    "Bilgi dağıtımı",
+    "Tahmin ettirme",
+    "Belirsizlik",
+    "Gerilim",
+    "Görsel açıklama",
+    "Ters köşe",
+    "Neden-sonuç zinciri",
+    "Çözüm",
+    "Kapanış"
+  ],
+  "observations": [],
+  "inferences": [],
+  "unknowns": [],
+  "components": []
+}

@@ -1,0 +1,30 @@
+{
+  "agent": "CAMERA",
+  "version": 0,
+  "status": "empty",
+  "source_video": null,
+  "summary": {},
+  "scope": [
+    "Kamera konumu",
+    "Kamera yüksekliği",
+    "Kamera açısı",
+    "Perspektif",
+    "Görüş alanı",
+    "Odak uzaklığı tahmini",
+    "Kadraj (çekim ölçeği)",
+    "Kompozisyon (üçler kuralı, simetri)",
+    "Pan",
+    "Tilt",
+    "Orbit",
+    "Dolly",
+    "Zoom",
+    "Kamera hız eğrisi",
+    "Kamera geçişleri",
+    "Takip edilen nesne",
+    "Derinlik algısı"
+  ],
+  "observations": [],
+  "inferences": [],
+  "unknowns": [],
+  "components": []
+}

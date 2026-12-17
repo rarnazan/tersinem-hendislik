@@ -1,0 +1,25 @@
+{
+  "agent": "CHARACTER",
+  "version": 0,
+  "status": "empty",
+  "source_video": null,
+  "summary": {},
+  "scope": [
+    "Anatomik oranlar",
+    "Baş ve gövde oranı (kafa birimi cinsinden boy)",
+    "Kol ve bacak uzunlukları",
+    "Eklem konumları",
+    "İskelet yapısı (kemik hiyerarşisi)",
+    "Silüet",
+    "Yüz geometrisi",
+    "Mimikler (ifade seti)",
+    "Kıyafet geometrisi",
+    "Rig gereksinimleri",
+    "Hareket kısıtlamaları",
+    "Karakter tutarlılığı"
+  ],
+  "observations": [],
+  "inferences": [],
+  "unknowns": [],
+  "components": []
+}

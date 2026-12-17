@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "dependency.schema.json",
+  "title": "Bağıntı Grafı",
+  "type": "object",
+  "required": ["version", "nodes", "edges"],
+  "properties": {
+    "version": {"type": "integer"},
+    "nodes": {"type": "array", "items": {"type": "string"}, "description": "Atomik bileşen ID'leri"},
+    "edges": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["source", "target", "type", "validity_condition", "confidence"],
+        "properties": {
+          "source": {"type": "string"},
+          "target": {"type": "string"},
+          "type": {"enum": ["causal", "temporal", "spatial", "geometric", "physical", "conditional", "hierarchical", "visual", "narrative", "functional"]},
+          "relation": {"type": "string", "description": "örn. 'source bittikten 3 kare sonra target başlar'"},
+          "validity_condition": {"type": "string"},
+          "evidence": {"type": "array", "items": {"$ref": "atomic_component.schema.json#/$defs/evidence"}},
+          "confidence": {"$ref": "atomic_component.schema.json#/$defs/confidence"}
+        }
+      }
+    }
+  }
+}

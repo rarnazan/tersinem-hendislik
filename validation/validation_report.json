@@ -1,0 +1,10 @@
+{
+  "version": 0,
+  "status": "empty",
+  "iteration": 0,
+  "metrics_file": "validation/metrics.json",
+  "areas": {},
+  "not_measured": [],
+  "history": [],
+  "stop_recommended": false
+}

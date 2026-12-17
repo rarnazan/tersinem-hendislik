@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "dna.schema.json",
+  "title": "DNA Dosyası",
+  "type": "object",
+  "required": ["agent", "version", "status", "observations", "inferences", "unknowns", "components"],
+  "properties": {
+    "agent": {"type": "string"},
+    "version": {"type": "integer", "minimum": 0},
+    "status": {"enum": ["empty", "in_progress", "complete", "needs_revision"]},
+    "source_video": {"type": ["string", "null"]},
+    "summary": {"type": "object"},
+    "observations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "statement", "evidence"],
+        "properties": {
+          "id": {"type": "string"},
+          "statement": {"type": "string"},
+          "evidence": {"type": "array", "items": {"$ref": "atomic_component.schema.json#/$defs/evidence"}, "minItems": 1},
+          "confidence": {"enum": ["measured", "observed"]}
+        }
+      }
+    },
+    "inferences": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "statement", "based_on", "confidence"],
+        "properties": {
+          "id": {"type": "string"},
+          "statement": {"type": "string"},
+          "based_on": {"type": "array", "items": {"type": "string"}, "minItems": 1},
+          "alternatives": {"type": "array", "items": {"type": "string"}},
+          "confidence": {"enum": ["inferred_high", "inferred_low", "hypothesis"]}
+        }
+      }
+    },
+    "unknowns": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["parameter", "reason"],
+        "properties": {
+          "parameter": {"type": "string"},
+          "reason": {"type": "string"},
+          "how_to_resolve": {"type": "string"}
+        }
+      }
+    },
+    "components": {"type": "array", "items": {"$ref": "atomic_component.schema.json"}}
+  }
+}

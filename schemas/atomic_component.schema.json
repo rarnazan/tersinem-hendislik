@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "atomic_component.schema.json",
+  "title": "Atomik Bileşen",
+  "type": "object",
+  "required": ["id", "type", "function", "initial_state", "final_state", "parameters", "trigger", "dependencies", "constraints", "time_range", "evidence", "confidence"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^[A-Z]{3,4}-[A-Z0-9]+-[0-9]{3}$", "description": "<AJAN>-<TÜR>-<NNN>"},
+    "type": {"type": "string", "description": "Bileşen türü (trajectory, pan, trigger, palette_color...)"},
+    "function": {"type": "string", "description": "Bileşenin sistemdeki görevi"},
+    "initial_state": {"type": ["object", "string", "null"]},
+    "final_state": {"type": ["object", "string", "null"]},
+    "parameters": {
+      "type": "object",
+      "additionalProperties": {"$ref": "#/$defs/parameter"}
+    },
+    "trigger": {"type": ["string", "null"], "description": "Bileşeni başlatan olay veya bileşen ID"},
+    "dependencies": {"type": "array", "items": {"type": "string"}},
+    "constraints": {"type": "array", "items": {"type": "string"}},
+    "time_range": {
+      "type": ["object", "null"],
+      "properties": {
+        "start_frame": {"type": "integer"},
+        "end_frame": {"type": "integer"},
+        "start_s": {"type": "number"},
+        "end_s": {"type": "number"}
+      }
+    },
+    "evidence": {"type": "array", "items": {"$ref": "#/$defs/evidence"}},
+    "confidence": {"$ref": "#/$defs/confidence"}
+  },
+  "$defs": {
+    "confidence": {"enum": ["measured", "observed", "inferred_high", "inferred_low", "hypothesis"]},
+    "evidence": {
+      "type": "object",
+      "required": ["source", "ref"],
+      "properties": {
+        "source": {"enum": ["frame", "tool", "audio", "shot", "component"]},
+        "ref": {"type": "string"},
+        "note": {"type": "string"}
+      }
+    },
+    "parameter": {
+      "type": "object",
+      "required": ["value", "confidence"],
+      "properties": {
+        "value": {},
+        "unit": {"type": "string"},
+        "range": {"type": "array", "minItems": 2, "maxItems": 2},
+        "curve": {"type": "string", "description": "linear, ease-in-out, cubic-bezier(...), spring(...)"},
+        "confidence": {"$ref": "#/$defs/confidence"}
+      }
+    }
+  }
+}

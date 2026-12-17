@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "deviation.schema.json",
+  "title": "Sapma Kaydı",
+  "type": "object",
+  "required": ["iteration", "deviations"],
+  "properties": {
+    "iteration": {"type": "integer"},
+    "deviations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "area", "deviation", "measurement", "root_cause", "affected_module", "affected_components", "fix", "status"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^DEV-[0-9]{3}$"},
+          "area": {"type": "string", "description": "Kontrol alanı (kadraj, zamanlama, renk...)"},
+          "deviation": {"type": "string", "description": "SAPMA"},
+          "measurement": {"type": "object", "description": "Referans ve çıktı değerleri; ölçüm aracı ile", "properties": {"reference": {}, "output": {}, "delta": {}, "tool": {"type": "string"}}},
+          "root_cause": {"type": "string", "description": "NEDEN"},
+          "affected_module": {"type": "string", "description": "ETKİLENEN MODÜL (dna dosyası)"},
+          "affected_components": {"type": "array", "items": {"type": "string"}},
+          "fix": {"type": "string", "description": "DÜZELTME"},
+          "status": {"enum": ["open", "fixed", "wont_fix", "regressed"]}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "agent": "ENVIRONMENT",
+  "version": 0,
+  "status": "empty",
+  "source_video": null,
+  "summary": {},
+  "scope": [
+    "Mekân geometrisi",
+    "Zemin",
+    "Duvarlar",
+    "Kapılar",
+    "Pencereler",
+    "Nesne konumları",
+    "Ölçek ilişkileri",
+    "Derinlik katmanları",
+    "Ön plan",
+    "Orta plan",
+    "Arka plan",
+    "Çarpışma sınırları",
+    "Karakter-ortam ilişkileri"
+  ],
+  "observations": [],
+  "inferences": [],
+  "unknowns": [],
+  "components": []
+}

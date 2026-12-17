@@ -1,0 +1,27 @@
+{
+  "agent": "STYLE",
+  "version": 0,
+  "status": "empty",
+  "source_video": null,
+  "summary": {},
+  "scope": [
+    "2D, 2.5D, 3D veya hibrit yapı",
+    "Görsel estetik",
+    "Geometrik sadeleştirme",
+    "Çizgi kalınlığı (çözünürlüğe oranla px)",
+    "Kontur yapısı (renkli/siyah, sabit/değişken kalınlık)",
+    "Renk paleti",
+    "Renkler arası oranlar (alan yüzdeleri)",
+    "Doku yoğunluğu",
+    "Gölgelendirme (flat, cel, gradient, PBR)",
+    "Materyal özellikleri",
+    "Gerçekçilik seviyesi",
+    "Karakter tasarım dili",
+    "Görsel soyutlama seviyesi",
+    "Stil tutarlılığı (sahneler arası sapma)"
+  ],
+  "observations": [],
+  "inferences": [],
+  "unknowns": [],
+  "components": []
+}

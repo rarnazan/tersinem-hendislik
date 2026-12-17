@@ -1,0 +1,13 @@
+# Büyük medya dosyaları repoya girmez
+input/*.mp4
+input/*.mov
+input/*.mkv
+input/*.webm
+analysis/frames/**/*.png
+analysis/frames/**/*.jpg
+output/*
+!output/.gitkeep
+!**/.gitkeep
+__pycache__/
+*.pyc
+.venv/

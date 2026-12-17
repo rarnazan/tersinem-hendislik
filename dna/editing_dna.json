@@ -1,0 +1,23 @@
+{
+  "agent": "EDITING",
+  "version": 0,
+  "status": "empty",
+  "source_video": null,
+  "summary": {},
+  "scope": [
+    "Sahne sırası",
+    "Kesme noktaları",
+    "Geçiş türleri (kesme, dissolve, wipe, match cut)",
+    "Kurgu ritmi",
+    "Katman sırası",
+    "Maskeleme",
+    "Yakınlaştırma",
+    "Görsel vurgu",
+    "Efekt zamanlaması",
+    "Sahne devamlılığı"
+  ],
+  "observations": [],
+  "inferences": [],
+  "unknowns": [],
+  "components": []
+}

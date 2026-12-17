@@ -1,0 +1,22 @@
+{
+  "agent": "EVENT",
+  "version": 0,
+  "status": "empty",
+  "source_video": null,
+  "summary": {},
+  "scope": [
+    "Başlangıç durumu",
+    "Olayı başlatan tetikleyici",
+    "Olayın aktörleri",
+    "Etkilenen nesneler",
+    "Eylemler",
+    "Tepkiler",
+    "Durum değişimleri",
+    "Neden-sonuç ilişkileri",
+    "Olayın bitiş koşulu"
+  ],
+  "observations": [],
+  "inferences": [],
+  "unknowns": [],
+  "components": []
+}

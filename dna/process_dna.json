@@ -1,0 +1,23 @@
+{
+  "agent": "PROCESS",
+  "version": 0,
+  "status": "empty",
+  "source_video": null,
+  "summary": {},
+  "scope": [
+    "İşlem sırası",
+    "Alt süreçler",
+    "Ön koşullar",
+    "Bağımlılıklar",
+    "Paralel işlemler",
+    "Geçiş koşulları",
+    "Fiziksel değişimler",
+    "Durum makineleri",
+    "Süreç başlangıcı ve bitişi",
+    "Her sürecin süresi"
+  ],
+  "observations": [],
+  "inferences": [],
+  "unknowns": [],
+  "components": []
+}

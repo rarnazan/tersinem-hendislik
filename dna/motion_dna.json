@@ -1,0 +1,28 @@
+{
+  "agent": "MOTION",
+  "version": 0,
+  "status": "empty",
+  "source_video": null,
+  "summary": {},
+  "scope": [
+    "Başlangıç koordinatları",
+    "Bitiş koordinatları",
+    "Hareket yönü",
+    "Hareket yörüngesi",
+    "Hız",
+    "İvme",
+    "Açısal hız",
+    "Eklem rotasyonları",
+    "Ağırlık merkezi",
+    "Easing eğrileri",
+    "Anticipation",
+    "Follow through",
+    "Overlapping action",
+    "Hareket döngüleri",
+    "Hareketler arası geçiş"
+  ],
+  "observations": [],
+  "inferences": [],
+  "unknowns": [],
+  "components": []
+}
